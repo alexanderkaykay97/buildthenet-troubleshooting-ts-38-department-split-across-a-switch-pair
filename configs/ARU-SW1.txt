@@ -1,0 +1,18 @@
+Current configuration:
+!
+!Version ArubaOS-CX FL.10.13.1000
+!export-password: default
+hostname ARU-SW1
+vlan 1
+vlan 40
+    name DEPT
+vlan 50
+    name SPARE
+spanning-tree
+interface 1/1/1
+    no shutdown
+    vlan access 40
+interface 1/1/2
+    no shutdown
+    vlan access 40
+https-server vrf mgmt
